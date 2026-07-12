@@ -1,0 +1,17 @@
+Taruh file logo Anda di folder ini (format .png/.jpg/.svg, disarankan
+gambar persegi misal 128x128px dengan latar transparan).
+
+Nama file bebas, karena path gambar ditentukan langsung di data/config.php,
+contoh:
+
+  'GitHub' => [
+      'url'  => 'https://github.com/reyhantamimh',
+      'icon' => 'assets/images/icons/github.png',
+  ],
+
+Cukup ganti nilai 'icon' sesuai nama file logo yang Anda taruh di sini.
+Setiap item sosial di config.php wajib ditulis dalam format 'url' + 'icon'
+seperti contoh di atas.
+
+Hapus file BACA-INI.txt ini kalau sudah tidak diperlukan, tidak
+berpengaruh ke website.

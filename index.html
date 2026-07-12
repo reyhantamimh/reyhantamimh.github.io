@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reyhan Tamim Harahap — Passionate about Web Development and Mobile App Development.</title>
+<meta name="description" content="Mengembangkan aplikasi web dan mobile melalui pembelajaran dan proyek nyata.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=10">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="site-header">
+    <div class="header-row">
+        <a href="#top" class="brand">REYTH.</a>
+        <nav class="site-nav" id="siteNav">
+            <a href="#profil">Profile</a>
+            <a href="#karya">Project</a>
+            <a href="#kontak">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Buka menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<!-- Index rail: penanda navigasi vertikal di tepi layar lebar. -->
+<nav class="index-rail" aria-label="Navigasi seksi">
+    <a href="#profil" data-rail="profil"><span class="rail-label">Profile</span></a>
+    <a href="#karya" data-rail="karya"><span class="rail-label">Project</span></a>
+    <a href="#kontak" data-rail="kontak"><span class="rail-label">Contact</span></a>
+</nav>
+
+<main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero scroll-fade hero-has-photo">
+                    <div class="hero-photo" aria-hidden="true">
+                <div class="hero-photo-shadow" style="background-image:url('assets/images/profil/profil3.png')"></div>
+                <img class="hero-photo-main" src="assets/images/profil/profil3.png" alt="">
+            </div>
+                <div class="wrap hero-inner">
+            <h1 class="hero-name reveal">Reyhan Tamim Harahap</h1>
+            <p class="hero-role reveal">Passionate about Web Development and Mobile App Development.</p>
+            <p class="hero-tagline reveal">Mengembangkan aplikasi web dan mobile melalui pembelajaran dan proyek nyata.</p>
+            <a href="#profil" class="hero-scroll reveal" aria-label="Gulir ke bawah">
+                <span>Jelajahi</span>
+                <svg width="14" height="20" viewBox="0 0 14 20" fill="none"><path d="M7 1v17M1.5 12 7 18l5.5-6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ PROFIL / PENGENALAN DIRI ============ -->
+    <section id="profil" class="dossier wrap reveal scroll-fade">
+        <div class="dossier-label">
+            <h2>Profile</h2>
+        </div>
+        <div class="dossier-body">
+            <div class="dossier-photo">
+                                    <img src="assets/images/profil/profil3.png" alt="Foto Reyhan Tamim Harahap">
+                            </div>
+            <div class="dossier-text">
+                <p class="dossier-bio">Saya adalah mahasiswa S1 Teknik Informatika Universitas Trilogi yang memiliki ketertarikan pada pengembangan aplikasi web, mobile, dan desain UI/UX. 
+    Saya senang membangun solusi digital yang tidak hanya berfungsi dengan baik, tetapi juga memberikan pengalaman pengguna yang nyaman. 
+    Saat ini saya terus mengembangkan kemampuan melalui berbagai proyek akademik dan proyek pribadi untuk memperdalam keterampilan di bidang software development. </p>
+
+                                <div class="skills">
+                    <span class="skills-label">Keahlian</span>
+                    <ul class="skills-list">
+                                                    <li>PHP</li>
+                                                    <li>JavaScript</li>
+                                                    <li>HTML &amp; CSS</li>
+                                                    <li>Unity</li>
+                                                    <li>Android Studio</li>
+                                                    <li>Dart</li>
+                                                    <li>MySQL</li>
+                                            </ul>
+                </div>
+                            </div>
+        </div>
+    </section>
+
+    <!-- ============ KARYA / PORTOFOLIO ============ -->
+    <section id="karya" class="catalog wrap reveal scroll-fade">
+        <div class="dossier-label">
+            <h2>Project</h2>
+        </div>
+
+        
+                        <div class="catalog-carousel">
+                    <div class="card-grid" id="cardGrid">
+                        <article class="card" data-category="Mobile">
+                <div class="card-top">
+                    <span class="card-year"></span>
+                </div>
+
+                                <div class="card-image">
+                                            <img
+                            src="assets/images/marketku/MarketKu1.jpeg"
+                            alt="Aplikasi Kasir MarketKu"
+                            loading="lazy"
+                            class="is-active"
+                        >
+                                            <img
+                            src="assets/images/marketku/MarketKu2.jpeg"
+                            alt="Aplikasi Kasir MarketKu — foto 2"
+                            loading="lazy"
+                            class=""
+                        >
+                                            <img
+                            src="assets/images/marketku/MarketKu3.jpeg"
+                            alt="Aplikasi Kasir MarketKu — foto 3"
+                            loading="lazy"
+                            class=""
+                        >
+                                            <img
+                            src="assets/images/marketku/MarketKu4.jpeg"
+                            alt="Aplikasi Kasir MarketKu — foto 4"
+                            loading="lazy"
+                            class=""
+                        >
+                                            <img
+                            src="assets/images/marketku/MarketKu5.jpeg"
+                            alt="Aplikasi Kasir MarketKu — foto 5"
+                            loading="lazy"
+                            class=""
+                        >
+                                                            <button type="button" class="card-image-next" aria-label="Lihat foto berikutnya">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                                    </div>
+                
+                <h3 class="card-title">Aplikasi Kasir MarketKu</h3>
+                <p class="card-category">Mobile</p>
+                <p class="card-desc">Aplikasi mobile untuk mencatat stok barang, transaksi digital, dan catatan pemasukan.</p>
+
+                                <ul class="card-tags">
+                                            <li>Android Studio</li>
+                                            <li>Flutter</li>
+                                            <li>SQLite</li>
+                                    </ul>
+                
+                                <a class="card-link" href="https://github.com/reyhantamimh/Marketku" target="_blank" rel="noopener noreferrer">
+                    Lihat Project <span aria-hidden="true">↗</span>
+                </a>
+                            </article>
+                        <article class="card" data-category="Mobile">
+                <div class="card-top">
+                    <span class="card-year"></span>
+                </div>
+
+                                <div class="card-image">
+                                            <img
+                            src="assets/images/reyprops/reyprops1.jpeg"
+                            alt="Aplikasi 3D Properti ReyProps"
+                            loading="lazy"
+                            class="is-active"
+                        >
+                                            <img
+                            src="assets/images/reyprops/reyprops2.png"
+                            alt="Aplikasi 3D Properti ReyProps — foto 2"
+                            loading="lazy"
+                            class=""
+                        >
+                                                            <button type="button" class="card-image-next" aria-label="Lihat foto berikutnya">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                                    </div>
+                
+                <h3 class="card-title">Aplikasi 3D Properti ReyProps</h3>
+                <p class="card-category">Mobile</p>
+                <p class="card-desc">AR visualisasi 3D sebuah rumah atau bangunan dengan marker.</p>
+
+                                <ul class="card-tags">
+                                            <li>Unity</li>
+                                            <li>Vuforia</li>
+                                            <li>SketchUp</li>
+                                            <li>3D</li>
+                                    </ul>
+                
+                                <a class="card-link" href="https://github.com/reyhantamimh/3D-AR-Properti" target="_blank" rel="noopener noreferrer">
+                    Lihat Project <span aria-hidden="true">↗</span>
+                </a>
+                            </article>
+                        <article class="card" data-category="Mobile">
+                <div class="card-top">
+                    <span class="card-year"></span>
+                </div>
+
+                                <div class="card-image">
+                                            <img
+                            src="assets/images/goblock/menu.png"
+                            alt="Aplikasi Game Puzzle Go Block!"
+                            loading="lazy"
+                            class="is-active"
+                        >
+                                            <img
+                            src="assets/images/goblock/gameplay.png"
+                            alt="Aplikasi Game Puzzle Go Block! — foto 2"
+                            loading="lazy"
+                            class=""
+                        >
+                                                            <button type="button" class="card-image-next" aria-label="Lihat foto berikutnya">
+                        <svg viewBox="0 0 24 24" fill="none"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                                    </div>
+                
+                <h3 class="card-title">Aplikasi Game Puzzle Go Block!</h3>
+                <p class="card-category">Mobile</p>
+                <p class="card-desc">Game Puzzle dengan papan 8x8 memiliki fitur menarik seperti bom, laser,dan meteor.</p>
+
+                                <ul class="card-tags">
+                                            <li>Python</li>
+                                            <li>Puzzle</li>
+                                            <li>Strategy</li>
+                                    </ul>
+                
+                                <a class="card-link" href="https://github.com/reyhantamimh/Go-Block-" target="_blank" rel="noopener noreferrer">
+                    Lihat Project <span aria-hidden="true">↗</span>
+                </a>
+                            </article>
+                    </div>
+                    </div>
+                    </section>
+
+    <!-- ============ KONTAK ============ -->
+
+    <section id="kontak" class="contact wrap reveal scroll-fade">
+        <div class="dossier-label">
+            <h2>Contact</h2>
+        </div>
+        <p class="contact-line">Tertarik berdiskusi atau bekerja sama? Silakan hubungi saya lewat salah satu tautan berikut</p>
+        <div class="contact-links">
+                                            <a class="contact-card" href="mailto:reyhantamim.harahap@gmail.com">
+                    <span class="contact-icon" aria-hidden="true">
+                        <img
+                            src="assets/images/icons/email.png"
+                            alt=""
+                            class="contact-icon-img"
+                            loading="lazy"
+                            onerror="this.style.display='none'"
+                        >
+                    </span>
+                    <span class="contact-text">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">reyhantamim.harahap@gmail.com</span>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                                            <a class="contact-card" href="https://github.com/reyhantamimh" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon" aria-hidden="true">
+                        <img
+                            src="assets/images/icons/github.png"
+                            alt=""
+                            class="contact-icon-img"
+                            loading="lazy"
+                            onerror="this.style.display='none'"
+                        >
+                    </span>
+                    <span class="contact-text">
+                        <span class="contact-label">GitHub</span>
+                        <span class="contact-value">github.com/reyhantamimh</span>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                                            <a class="contact-card" href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon" aria-hidden="true">
+                        <img
+                            src="assets/images/icons/linkedin.png"
+                            alt=""
+                            class="contact-icon-img"
+                            loading="lazy"
+                            onerror="this.style.display='none'"
+                        >
+                    </span>
+                    <span class="contact-text">
+                        <span class="contact-label">LinkedIn</span>
+                        <span class="contact-value">linkedin.com/in/username</span>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                                            <a class="contact-card" href="https://instagram.com/reyhantmm" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-icon" aria-hidden="true">
+                        <img
+                            src="assets/images/icons/instagram.png"
+                            alt=""
+                            class="contact-icon-img"
+                            loading="lazy"
+                            onerror="this.style.display='none'"
+                        >
+                    </span>
+                    <span class="contact-text">
+                        <span class="contact-label">Instagram</span>
+                        <span class="contact-value">instagram.com/reyhantmm</span>
+                    </span>
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+                    </div>
+    </section>
+
+</main>
+
+<footer class="site-footer wrap">
+    <p>© 2026 Reyth.</p>
+</footer>
+
+<script src="assets/js/script.js?v=3"></script>
+</body>
+</html>
